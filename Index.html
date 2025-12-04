@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Puding Manis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1 class="logo">PudingManis</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#pelanggan">Pelanggan</a></li>
+            <li><a href="#keranjang">Keranjang</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>Puding Lembut & Manis Necha</h2>
+            <p>Manjakan harimu dengan dessert favoritmu</p>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu">
+        <h2 class="section-title">Menu Puding</h2>
+
+        <div class="menu-container">
+
+            <div class="card">
+                <img src="puding mangga.jpeg">
+                <h3>Puding Mangga</h3>
+                <p>Rp 15.000</p>
+                <button class="beli">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="puding coklat.jpeg">
+                <h3>Puding Coklat</h3>
+                <p>Rp 16.000</p>
+                <button class="beli">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="puding vanila c.avif">
+                <h3>Puding Vanilla Coklat</h3>
+                <p>Rp 20.000</p>
+                <button class="beli">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="puding melon.avif">
+                <h3>Puding Melon</h3>
+                <p>Rp 15.000</p>
+                <button class="beli">Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="puding stroberry.jpg">
+                <h3>Puding Stroberi</h3>
+                <p>Rp 18.000</p>
+                <button class="beli">Beli</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FORM PEMESANAN -->
+    <section id="pemesanan" class="pemesanan">
+        <h2 class="section-title">Form Pemesanan</h2>
+
+        <form class="form-card">
+            <label>Nama Pemesan</label>
+            <input type="text" placeholder="Nama lengkap..." required>
+
+            <label>Menu yang dipesan</label>
+            <select required>
+                <option>Pilih menu</option>
+                <option>Puding Mangga</option>
+                <option>Puding Coklat</option>
+                <option>Puding Vanilla Coklat</option>
+                <option>Puding Melon</option>
+                <option>Puding Stroberi</option>
+            </select>
+
+            <label>Jumlah</label>
+            <input type="number" min="1" required>
+
+            <label>Metode Pembayaran</label>
+            <select required>
+                <option>DANA</option>
+                <option>GoPay</option>
+                <option>COD</option>
+            </select>
+
+            <button type="submit" class="btn-submit">Pesan Sekarang</button>
+        </form>
+    </section>
+
+    <!-- RIWAYAT PEMBAYARAN -->
+    <section id="riwayat" class="riwayat">
+        <h2 class="section-title">Riwayat Pembayaran</h2>
+
+        <div class="riwayat-list">
+            <p>Belum ada transaksi...</p>
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="tentang">
+        <h2 class="section-title">Tentang Toko</h2>
+        <p>Toko Puding Manis menyediakan berbagai varian puding segar setiap hari dengan bahan premium.</p>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="kontak">
+        <h2 class="section-title">Kontak Saya</h2>
+        <p>WhatsApp: 0831-1235-0043</p>
+        <p>Instagram: @pudingmanisnecha</p>
+    </section>
+
+    <!-- PELANGGAN -->
+    <section id="pelanggan" class="pelanggan">
+        <h2 class="section-title">Testimoni Pelanggan</h2>
+        <div class="testi">
+            <p>"Pudingnya lembut, manisnya pas! Favorite!"</p>
+        </div>
+    </section>
+
+    <!-- KERANJANG -->
+    <section id="keranjang" class="keranjang">
+        <h2 class="section-title">Keranjang Pembayaran</h2>
+
+        <div class="cart-box">
+            <p>Keranjang masih kosong...</p>
+        </div>
+    </section>
+
+    <footer>
+       <p>@ 2025 pudingmanisnecha</p>
+       <p>Necha Aulia Natasya</p>
+       <p>XI TKJ 3 / 27</p>
+    </footer>
+
+</body>
+</html>
